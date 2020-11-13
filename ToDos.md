@@ -1,7 +1,11 @@
 ## Requirements
++ update Android Gradle Plugin
+- update Kotlin
 - update dependencies
-- update Android Gradle Plugin?
 - fix IntelliJ findings
+- update targetSdkVersion
+
+
 
 ## ToDos
-- DoR
+
