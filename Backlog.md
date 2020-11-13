@@ -1,6 +1,4 @@
-* remove title and note from screen, display everything on Graph instead
-* increase size of entries
-* touch graph to move to other entries (highlight notes you can move to)
+* note get lost, because event to save note isn't fired
 
 * add Firebase analytics
 * add advertisement
