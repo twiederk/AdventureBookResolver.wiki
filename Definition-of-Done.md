@@ -14,8 +14,5 @@
 * released version from master branch (remove -SNAPSHOT in build.gradle(app))
 * pushed to GitHub
 * turned requirements into features of version
-* install new version on smart phone
-* create branch for next release (update versionName with SNAPSHOT and versionCode in build.gradle android)
-* zip and send workspace
 * send Know*How links to OnlineKnowHowList project
 
