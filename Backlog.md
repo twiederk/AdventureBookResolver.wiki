@@ -1,3 +1,7 @@
+* remove title and note from screen, display everything on Graph instead
+* increase size of entries
+* touch graph to move to other entries (highlight notes you can move to)
+
 * add Firebase analytics
 * add advertisement
 * add in-app payment to remove advertisement
