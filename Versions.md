@@ -1,3 +1,11 @@
+## Version 4.0.0
+* add in-app payment for empty book
+* update versions of dependencies
+* add plantUML for diagrams in asciidoctor
+* moved DoR and DoD to wiki
+
+
+
 ## Version 3.2.0
 * replace add action with floating action button (fab)
 * Know-How
