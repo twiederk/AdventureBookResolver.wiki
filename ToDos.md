@@ -2,10 +2,13 @@
 + update Android Gradle Plugin
 + update Kotlin
 - update dependencies
-- fix IntelliJ findings
 - update targetSdkVersion
+- fix ignored instrumented tests
+- fix IntelliJ findings
+
 
 
 
 ## ToDos
+- update billing dependencies
 
