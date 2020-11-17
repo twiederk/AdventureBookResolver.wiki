@@ -10,6 +10,7 @@
 
 
 ## ToDos
+- fix ActionAddDialogInstrumentedTest.add_action_to_entry() test
 
 
 
