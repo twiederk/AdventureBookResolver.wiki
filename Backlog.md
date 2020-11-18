@@ -1,5 +1,3 @@
-* note get lost, because event to save note isn't fired
-
 * add Firebase analytics
 * add advertisement
 * add in-app payment to remove advertisement
@@ -25,10 +23,7 @@
   * remove comments from Billing (SRP)
   * document different scenarios to implement in app payment
 
-* fix ignored test ActionAddDialogInstrumentedTest.add_action_to_entry
-
 * Architecture
-  * app crashes if adding an action pointing to the same id like the current entry
   * load and save games only to internal files
     * move load to option menu and open LoadDialog which displays list of games to load in RecyclerView
     * rename load/save to export/import and keep them in Generic command panel
@@ -78,10 +73,13 @@
   * EntryPanel
     * create enum to hold lambdas of EntryOnFocusChangeListener (like Command)
   * ActionPanel
+    * note get lost, because event to save note isn't fired
+    * app crashes if adding an action pointing to the same id like the current entry
     * display message if action isn't added, because of missing label or id
     * display icon when swiping to delete an action
     * add button or checkbox to mark entry as way point to EntryPanel
   * GraphPanel
+    * bug: graph isn't centered on first open of app
     * display title and label only for current entry and next entries
     * display edge.label for next actions
     * move to entry by touching entry in GraphView
