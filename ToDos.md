@@ -4,12 +4,13 @@
 + update dependencies
 + update targetSdkVersion
 + fix ignored instrumented tests
-- fix IntelliJ findings
++ fix IntelliJ findings
 
 
 
 ## ToDos
-
+DoD
+release
 
 
 ## Ideas
