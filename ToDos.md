@@ -3,14 +3,12 @@
 + update Kotlin
 + update dependencies
 + update targetSdkVersion
-- fix ignored instrumented tests
++ fix ignored instrumented tests
 - fix IntelliJ findings
 
 
 
-
 ## ToDos
-- fix swipe test
 
 
 
