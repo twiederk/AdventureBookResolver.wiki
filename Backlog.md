@@ -89,7 +89,7 @@
         - x > left && < right && y < top && y > bottom
       - click on dest entry of next action => move to entry
     * sort entries with same depth by being part of path and then by visited/unvisited
-    * zoom
+    * zoom with slider
     * frustum culling
     * display label of edges
     * reduce number of arguments of GraphEntry and GraphEdge constructor
