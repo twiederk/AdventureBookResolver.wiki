@@ -14,7 +14,4 @@ release
 
 
 ## Ideas
-- remove clear history from main menu
-- add BillingTest
-- get ABR running on laptop
 
