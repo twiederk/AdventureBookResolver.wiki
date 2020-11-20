@@ -1,4 +1,3 @@
-* get ABR running on laptop
 * add Firebase analytics
 * add advertisement
 * add in-app payment to remove advertisement
@@ -33,11 +32,7 @@
   * add export and import functionality
     * request permissions only where it is needed
   * check rights to access filesystem only by loading or saving a file
-  * fix instrumented tests
-  * fix ActionAddDialogInstrumentedTest.add_action_to_entry
   * replace Action with LabeledEdge (access protected source and dest)
-  * add to GitHub as private project (https://help.github.com/en/github/administering-a-repository/setting-repository-visibility)
-  * clean up git (new checkout)
   * update html layouts
     * PlayerPanel: add content of InventoryFragment, remove BookPanel
     * SolutionPanel: add BookPanel
@@ -46,16 +41,11 @@
   * use tabs as headings for fragments (tabbed activity)
   * use same naming convention for all tests
   * improve test coverage of Logger, LogFragment, LogActivity
-  * fix IntelliJ warnings
   * create professional icon
-  * active lint in android build and fix findings (see android/build.gradle lintOptions)
-  * update gradle-asciidoc-plugin to 2.x.x
-  * AssertJ-android (http://square.github.io/assertj-android/)
   * Monkey, MonkeyRunner
   * check layout of Titan Companion app
   * use JUnit5 (“Android Unit Testing with JUnit5” von Boon Keat Teo https://link.medium.com/Aovoy5sDp1)
   * how to test onCreateViewHolder for RecyclerView.Adapter?
-  * CI and CD (https://appcenter.ms/, https://www.buddybuild.com/, https://sentry.io/)
   * ResetCommand: resets to specific entry. Like "go back to chapter start" in Minecraft book
     * increase number of tries
     * resets current entry to specific entry
@@ -65,32 +55,25 @@
 * Main Activity
   * remove clear history from main menu
   * create instrumented test for restart from option menu
+  * extract option menu handling to separate class
   * remove MainActivity onCreateOptionsMenu and onOptionsItemSelected
   * implement test for MainActivity.onStart()
   * why are get methods of GenericCommandFragment only party covered?
-  * extract option menu handling to separate class
 
 * EntryFragment
-  * Replace Entry- and ActionPanel with GraphPanel
+  * Replace EntryPanel with GraphPanel
   * instrumented tests of Entry- and ActionPanel should verify call of graphPanel.update()
   * EntryPanel
     * create enum to hold lambdas of EntryOnFocusChangeListener (like Command)
-  * ActionPanel
     * note get lost, because event to save note isn't fired
+  * ActionPanel
     * app crashes if adding an action pointing to the same id like the current entry
     * display message if action isn't added, because of missing label or id
     * display icon when swiping to delete an action
     * add button or checkbox to mark entry as way point to EntryPanel
   * GraphPanel
-    * bug: graph isn't centered on first open of app
     * display title and label only for current entry and next entries
     * display edge.label for next actions
-    * move to entry by touching entry in GraphView
-      - check only dest GraphEntries of next action
-        - x = event.x - offset
-        - y = event.y - offset
-        - x > left && < right && y < top && y > bottom
-      - click on dest entry of next action => move to entry
     * sort entries with same depth by being part of path and then by visited/unvisited
     * zoom with slider
     * frustum culling
