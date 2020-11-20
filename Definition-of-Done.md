@@ -5,9 +5,12 @@
 * JUnit test coverage com.d20charactersheet.adventurebookresolver.nativeapp
   * Class: 87% | Method: 83% | Line: 80%
 * code analyse 
-  * Android 22 warnings
-  * Kotlin 2 warnings 1 weak warning
-  * Proofreading 5 typos
+  * Android 3 warnings
+    * GraphView.kt: Custom view 'GraphView' overrides 'onTouchEvent' but not 'performClick'
+    * AndroidManifest.xml: WRITE_EXTERNAL_STORAGE no longer provides write access when targeting Android 11+, even when using 'requestLegacyExternalStorage'
+    * AndroidManifest.xml: On SDK version 23 and up, your app data will be automatically backed up and restored on app install. Consider adding the attribute 'android:fullBackupContent' to specify an '@xml' resource which configures which files to backup. More info: https://developer.android.com/training/backup/autosyncapi.html
+
+  * Proofreading 2 typos
 * squashed to one commit
 * merged into master branch!!!
 * (AFTER MERGE: deleted feature branch)
