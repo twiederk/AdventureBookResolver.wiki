@@ -1,3 +1,4 @@
+* get ABR running on laptop
 * add Firebase analytics
 * add advertisement
 * add in-app payment to remove advertisement
@@ -6,6 +7,7 @@
   * Call queryPurchases() in your onResume() method, because a user can make a purchase when your app is in the background (for example, redeeming a promo code in the Google Play Store app).
 * add app to Google Play Store
 * add in-app payment to buy an empty adventure book
+  * add BillingTest
   * write all tests for startBillingFlow
     * billing client not ready
     * skuDetailsList is null
@@ -61,6 +63,7 @@
   * getExternalStoragePublicDirectory(String!): File! is deprecated
 
 * Main Activity
+  * remove clear history from main menu
   * create instrumented test for restart from option menu
   * remove MainActivity onCreateOptionsMenu and onOptionsItemSelected
   * implement test for MainActivity.onStart()
