@@ -1,4 +1,13 @@
-## Version 4.0.0
+# Version 4.1.0
+* update Android Gradle Plugin
+* update Kotlin
+* update dependencies
+* update targetSdkVersion
+* fix ignored instrumented tests
+* fix IntelliJ findings
+
+
+# Version 4.0.0
 * add in-app payment for empty book
 * update versions of dependencies
 * add plantUML for diagrams in asciidoctor
@@ -6,7 +15,7 @@
 
 
 
-## Version 3.2.0
+# Version 3.2.0
 * replace add action with floating action button (fab)
 * Know-How
   * https://material.io/develop/android/components/floating-action-button/
@@ -15,7 +24,7 @@
 
 
 
-## Version 3.1.0
+# Version 3.1.0
 * Your anti-virus program might be impacting your build performance. Android Studio checked the following directories: C\Users\Torsten Wiederkehr\.gradle, D:\Android-SDK, E:\sourcecode\GraphView, C:\Users\Torsten Wiederkehr\.AndroidStudio3.5\system
 * entry_fragment_layout.html add GraphPanel
 * display entry.id in GraphEntry
@@ -27,7 +36,7 @@
 
 
 
-## Version 3.0.0
+# Version 3.0.0
 * use Android Studio for development
 * display graph in EntryFragment
   * move graph around
@@ -44,23 +53,23 @@
 
 
 
-## Version 2.2.1
+# Version 2.2.1
 * bug fix: set provisions and gold to initial values at restart
 
 
-## Version 2.2.0
+# Version 2.2.0
 * display action in green if they lead to way point
 * display action in red if they lead to dead end
 
 
 
-## Version 2.1.0
+# Version 2.1.0
 * add commands to set way mark, display way points and solve the book
 * handle exceptions in command execution
 
 
 
-## Version 2.0.0
+# Version 2.0.0
 * update kotlin_version to 1.3.61
 * delete ING files and decompress script
 * fix willReturn errors
@@ -76,22 +85,22 @@
 
 
 
-## Version 1.3.0
+# Version 1.3.0
 * administer provisions
 
 
 
-## Version 1.2.0
+# Version 1.2.0
 * implemented book note
 
 
 
-## Version 1.1.0
+# Version 1.1.0
 * administer gold on InventoryPanel
 
 
 
-## Version 1.0.0
+# Version 1.0.0
 * create own icon
   * Create app icons with Image Asset Studio (https://developer.android.com/studio/write/image-asset-studio)
   * Adaptive Symbol (https://developer.android.com/guide/practices/ui_guidelines/icon_design_adaptive.html)
@@ -100,7 +109,7 @@
 
 
 
-## Version 0.9.0
+# Version 0.9.0
 * Commands
   * RestartCommand
 * Architecture
@@ -112,7 +121,7 @@
 
 
 
-## Version 0.8.0
+# Version 0.8.0
 * Commands
   * AddItemToInventoryCommand
   * DisplayInventoryCommand
@@ -126,7 +135,7 @@
 
 
 
-## Version 0.7.0
+# Version 0.7.0
 * Architecture
   * update com.android.tools.build:gradle to current version
   * create EntryFragment to avoid soft keyboard overlaying widgets
@@ -135,7 +144,7 @@
 
 
 
-## Version 0.6.0
+# Version 0.6.0
 * Architecture
   * document that *Listeners are KoinComponents to get their dependencies injected
   * document that Tests with Koin have the suffix KoinTest
@@ -159,7 +168,7 @@
 
 
 
-## Version 0.5.0
+# Version 0.5.0
 * AddCommand
 * EditCommand
 * MoveCommand
@@ -172,7 +181,7 @@
 
 
 
-## Version 0.4.0
+# Version 0.4.0
 * DisplayPathCommand (Tries, Entries)
 * use dependency injection (Dagger2 or Spring for Android)
   * Game should not be an companion object.
@@ -185,7 +194,7 @@
 
 
 
-## Version 0.3.0
+# Version 0.3.0
 * DisplayAttributesCommand
 * IncreaseAttributeCommand
 * DecreaseAttributeCommand
@@ -201,7 +210,7 @@
 
 
 
-## Version 0.2.0
+# Version 0.2.0
 * LoadCommand
 * SaveCommand
 * improve test on classes
@@ -225,7 +234,7 @@
 
 
 
-## Version 0.1.0
+# Version 0.1.0
 * compress and decompress scripts
 * display book title
 * create layout for main, inventory and generic command tab
