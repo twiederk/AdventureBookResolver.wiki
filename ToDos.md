@@ -7,8 +7,10 @@
 
 ## ToDos
 - move to entry by touching entry in GraphView
-  - check only dest GraphEntries of next action
+  - GraphView calls game to modify book. BookRenderer renders book.
   - click on dest entry of next action => move to entry
+  - click on current => open EntryPanel (title, note)
+  - click on other entry => center on entry
   - render entries not in touch this current node in grey
 - test GraphView.center() with Espresso
 - documentation
