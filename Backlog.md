@@ -112,6 +112,7 @@
     * information to display: title, id, note (expandable?)
     * delete way point with swipe action
     * calculate solution in separate thread and display wait animation in the meanwhile
+    * render an image of the calculated solution and display it
 
 * GenericCommandFragment
   * add instrumented test for each command
