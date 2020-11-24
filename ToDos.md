@@ -1,7 +1,7 @@
 ## Requirements
 + move to entry by touching entry in GraphView
 + bug: graph isn't centered on first open of app
-- get ABR running on laptop
++ get ABR running on laptop
 - Know-How
   - https://plantuml.com/de/class-diagram
   - https://plantuml.com/de/sequence-diagram
@@ -9,6 +9,8 @@
 
 
 ## ToDos
+- DoD
+- release
 
 
 
@@ -24,5 +26,5 @@
 - move to new entry can open entry panel immediately
   - title of action could be title of new entry
 - render title of action to line in Graph
-
+- remove gradlew from Git?
 
