@@ -2,11 +2,12 @@
 - move to entry by touching entry in GraphView
 + bug: graph isn't centered on first open of app
 - get ABR running on laptop
+- Know-How
+  - https://plantuml.com/de/class-diagram
 
 
 
 ## ToDos
-- test GraphView.center() with Espresso
 - documentation
   - BookRenderer calculates all information necessary for rendering, but is independent of all rendering compontents
   - GraphCanvas renders the graph
