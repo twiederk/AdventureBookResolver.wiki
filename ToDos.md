@@ -1,5 +1,5 @@
 ## Requirements
-- move to entry by touching entry in GraphView
++ move to entry by touching entry in GraphView
 + bug: graph isn't centered on first open of app
 - get ABR running on laptop
 - Know-How
@@ -9,14 +9,13 @@
 
 
 ## ToDos
-- documentation
-  - BookRenderer calculates all information necessary for rendering, but is independent of all rendering compontents
-  - GraphCanvas renders the graph
-  - GraphView Android View Compontent receives all unser input, forwards information to Graph??? for renderring
 
 
 
 ## Ideas
+- Game.touch() is the same as Game.move()!?
+- move input handling of GraphView in separate class
+  => update class diagram in asciidoc
 - click on current => open EntryPanel (title, note)
 - remove EntryPanel from EntryFragment
 - click on other entry => center on entry
