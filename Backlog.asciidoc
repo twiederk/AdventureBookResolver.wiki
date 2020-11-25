@@ -3,7 +3,6 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 :toc:
 
 = Architecture
-* remove gradlew from Git
 * replace Action with LabeledEdge (access protected source and dest)
 * update html layouts
 ** PlayerPanel: add content of InventoryFragment, remove BookPanel
@@ -41,7 +40,6 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * instrumented tests of Entry- and ActionPanel should verify call of graphPanel.update()
 
 == EntryPanel
-* Bug: note get lost, because event to save note isn't fired
 * create enum to hold lambdas of EntryOnFocusChangeListener (like Command)
 
 == ActionPanel
@@ -51,10 +49,6 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * add button or checkbox to mark entry as way point to EntryPanel
 
 == GraphPanel
-* Game.touch() is the same as Game.move()!?
-* move input handling of GraphView in separate class => update class diagram in asciidoc
-* click on current => open EntryPanel (title, note)
-* remove EntryPanel from EntryFragment
 * click on other entry => center on entry
 * render entries not in touch this current node in grey => render half transparent rectangle above entry
 * move to new entry can open entry panel immediately => title of action could be title of new entry
