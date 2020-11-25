@@ -1,14 +1,8 @@
 ## Requirements
 
-- Know-How
-  - https://plantuml.com/de/class-diagram
-  - https://plantuml.com/de/sequence-diagram
-
 
 
 ## ToDos
-- DoD
-- release
 
 
 
