@@ -126,47 +126,45 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 == GoldPanel
 == ProvisionsPanel
 * display message if provision is eaten
-** 'fun View.showSnackbar(message : String) { Snackbar.make(this,message,Snackbar.LENGTH_SHORT).show() }'
-** fun Context.showToast(msg: String,length : Int) { Toast.makeText(this, msg, Toast.LENGTH_SHORT).show() }
+** `fun View.showSnackbar(message : String) { Snackbar.make(this,message,Snackbar.LENGTH_SHORT).show() }`
+** `fun Context.showToast(msg: String,length : Int) { Toast.makeText(this, msg, Toast.LENGTH_SHORT).show() }`
+
 == InventoryPanel
 
 = SolutionFragment
 == BookPanel
-    * display adventure path with RecyclerView.
-    * expand path entry if touched, and display note and actions then
+* display adventure path with RecyclerView.
+* expand path entry if touched, and display note and actions then
 == SolutionPanel
-    * display list of way points at BookPanel (RecyclerView)
-    * information to display: title, id, note (expandable?)
-    * delete way point with swipe action
-    * calculate solution in separate thread and display wait animation in the meanwhile
-    * render an image of the calculated solution and display it
+* display list of way points at BookPanel (RecyclerView)
+* information to display: title, id, note (expandable?)
+* delete way point with swipe action
+* calculate solution in separate thread and display wait animation in the meanwhile
+* render an image of the calculated solution and display it
 
 = GenericCommandFragment
-  * add instrumented test for each command
-  * add instrumented test for clear button
-  * check exception handling in ExecuteOnClickListener.executeCommand
-  * for each command create ideas how to replace it and on which panel it should be displayed
-    * Create
-    * Unvisited
-    * Path
-    * Run
-    * Search
-    * RollDie: may be same way like Titan Companion (sandwich menu) and dialog to display result
+* add instrumented test for each command
+* add instrumented test for clear button
+* check exception handling in ExecuteOnClickListener.executeCommand
+* for each command create ideas how to replace it and on which panel it should be displayed
+** Create
+** Unvisited
+** Path
+** Run
+** Search
+** RollDie: may be same way like Titan Companion (sandwich menu) and dialog to display result
 
 = Sales
-  * upload beta version to app store
-  * how to release an app (signing an app)
-  * In app payment each time a new book is created (CreateCommand)
-  * create store entry (add images, add description)
-  * create manual
-  * MVP
-    * replace GenericCommandPanel with GUI (Create, Unvisited, Path, Run, Search, Roll die, Way points, Solve, Set way mark)
-    + display of graph (must-have)
-    * in-app payment (must-have)
-      - remove advertisement (non-consumable)
-      - empty book (consumable)
-    * Firebase integration (must-have)
-    * Advertisement (must-have)
-  * Tester
-    * Simone, Gabriel, Felix
-    * The evil book
+* upload beta version to app store
+* how to release an app (signing an app)
+* In app payment each time a new book is created (CreateCommand)
+* create store entry (add images, add description)
+* create manual
+* MVP
+** replace GenericCommandPanel with GUI (Create, Unvisited, Path, Run, Search, Roll die, Way points, Solve, Set way mark)
+** display of graph (must-have)
+** in-app payment (must-have)
+*** remove advertisement (non-consumable)
+*** empty book (consumable)
+* Firebase integration (must-have)
+* Advertisement (must-have)
