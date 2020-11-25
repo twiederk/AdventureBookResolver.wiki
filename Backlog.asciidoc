@@ -41,7 +41,7 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 
 == Billing
 * add in-app payment to remove advertisement
-  You should call queryPurchases() at least twice in your code:
+** You should call queryPurchases() at least twice in your code:
 ** Call queryPurchases() every time your app launches so that you can restore any purchases that a user has made since the app last stopped.
 ** Call queryPurchases() in your onResume() method, because a user can make a purchase when your app is in the background (for example, redeeming a promo code in the Google Play Store app).
 * add app to Google Play Store
@@ -56,8 +56,7 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 *** cancel message
 *** error message
 ** How to write tests for billing
-*** Problem async (Coroutines)
-      => Learn about coroutines and how to test them
+*** Problem async (Coroutines) => Learn about coroutines and how to test them
 ** kotlinx-coroutines-test
 ** Espresso test for billing?
 * remove log statements from Billing
@@ -89,15 +88,12 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 
 == GraphPanel
 * Game.touch() is the same as Game.move()!?
-* move input handling of GraphView in separate class
-  => update class diagram in asciidoc
+* move input handling of GraphView in separate class => update class diagram in asciidoc
 * click on current => open EntryPanel (title, note)
 * remove EntryPanel from EntryFragment
 * click on other entry => center on entry
-* render entries not in touch this current node in grey
-  => render half transparent rectangle above entry
-* move to new entry can open entry panel immediately
-  => title of action could be title of new entry
+* render entries not in touch this current node in grey => render half transparent rectangle above entry
+* move to new entry can open entry panel immediately => title of action could be title of new entry
 * render title of action to line in Graph
 * display title and label only for current entry and next entries
 * display edge.label for next actions
@@ -109,25 +105,29 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * select entries on image
 * drag'n'drop entries on image, in including edges
 * render shadow behind entries
+....
         private val shadowPaint = Paint(0).apply {
           color = 0x101010
           maskFilter = BlurMaskFilter(8f, BlurMaskFilter.Blur.NORMAL)
         }
         // Draw the shadow
         drawOval(shadowBounds, shadowPaint)
+....
 * center entries of each depth level
-      - maxWidth: max number of entries * (WIDTH + PADDING)
-      - position = maxWidth / (number of entries + 1)
-      - left = (position * index) - (WIDTH / 2)
+....
+      maxWidth: max number of entries * (WIDTH + PADDING)
+      position = maxWidth / (number of entries + 1)
+      left = (position * index) - (WIDTH / 2)
+....
 * add entry by pressing hovering (+) button on EntryPanel
 
 = PlayerFragment
 == AttributesPanel
 == GoldPanel
 == ProvisionsPanel
-    * display message if provision is eaten
-      - fun View.showSnackbar(message : String) { Snackbar.make(this,message,Snackbar.LENGTH_SHORT).show() }
-      - fun Context.showToast(msg: String,length : Int) { Toast.makeText(this, msg, Toast.LENGTH_SHORT).show() }
+* display message if provision is eaten
+** 'fun View.showSnackbar(message : String) { Snackbar.make(this,message,Snackbar.LENGTH_SHORT).show() }'
+** fun Context.showToast(msg: String,length : Int) { Toast.makeText(this, msg, Toast.LENGTH_SHORT).show() }
 == InventoryPanel
 
 = SolutionFragment
