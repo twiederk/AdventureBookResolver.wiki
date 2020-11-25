@@ -1,7 +1,5 @@
 ## Requirements
-+ move to entry by touching entry in GraphView
-+ bug: graph isn't centered on first open of app
-+ get ABR running on laptop
+
 - Know-How
   - https://plantuml.com/de/class-diagram
   - https://plantuml.com/de/sequence-diagram
