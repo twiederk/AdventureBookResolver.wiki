@@ -1,13 +1,9 @@
 = Backlog
 Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
-:toc: right
+:toc:
 
 = Architecture
 * remove gradlew from Git
-* save game by quitting the app and load game by starting/resuming the app
-* add export and import functionality
-** request permissions only where it is needed
-* check rights to access filesystem only by loading or saving a file
 * replace Action with LabeledEdge (access protected source and dest)
 * update html layouts
 ** PlayerPanel: add content of InventoryFragment, remove BookPanel
@@ -17,43 +13,21 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * use tabs as headings for fragments (tabbed activity)
 * use same naming convention for all tests
 * improve test coverage of Logger, LogFragment, LogActivity
-* create professional icon
 * check layout of Titan Companion app
-* use JUnit5 (“Android Unit Testing with JUnit5” von Boon Keat Teo https://link.medium.com/Aovoy5sDp1)
 * how to test onCreateViewHolder for RecyclerView.Adapter?
 * ResetCommand: resets to specific entry. Like "go back to chapter start" in Minecraft book
 ** increase number of tries
 ** resets current entry to specific entry
 ** deletes all actions until specific entry (like an undo)
-* getExternalStoragePublicDirectory(String!): File! is deprecated
-
-== Billing
-* add in-app payment to remove advertisement
-** You should call queryPurchases() at least twice in your code:
-** Call queryPurchases() every time your app launches so that you can restore any purchases that a user has made since the app last stopped.
-** Call queryPurchases() in your onResume() method, because a user can make a purchase when your app is in the background (for example, redeeming a promo code in the Google Play Store app).
-* add app to Google Play Store
-* add in-app payment to buy an empty adventure book
-** add BillingTest
-** write all tests for startBillingFlow
-*** billing client not ready
-*** skuDetailsList is null
-*** skuDetailsList.get(0) is null (zero is a magic number)
-** write all tests for PurchasesUpdatedListener
-*** handlePurchase
-*** cancel message
-*** error message
-** How to write tests for billing
-*** Problem async (Coroutines) => Learn about coroutines and how to test them
-** kotlinx-coroutines-test
-** Espresso test for billing?
-* remove log statements from Billing
-* remove comments from Billing (SRP)
-* document different scenarios to implement in app payment
 
 
 = Main Activity
 * load and save games only to internal files
+* getExternalStoragePublicDirectory(String!): File! is deprecated
+* save game by quitting the app and load game by starting/resuming the app
+** check rights to access filesystem only by loading or saving a file
+* add export and import functionality
+** request permissions only where it is needed
 ** move load to option menu and open LoadDialog which displays list of games to load in RecyclerView
 ** rename load/save to export/import and keep them in Generic command panel
 * remove clear history from main menu
@@ -64,7 +38,6 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * why are get methods of GenericCommandFragment only party covered?
 
 = EntryFragment
-* replace EntryPanel with GraphPanel
 * instrumented tests of Entry- and ActionPanel should verify call of graphPanel.update()
 
 == EntryPanel
@@ -85,15 +58,12 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * click on other entry => center on entry
 * render entries not in touch this current node in grey => render half transparent rectangle above entry
 * move to new entry can open entry panel immediately => title of action could be title of new entry
-* render title of action to line in Graph
 * display title and label only for current entry and next entries
-* display edge.label for next actions
+* display edge.label for next actions to line in Graph
 * sort entries with same depth by being part of path and then by visited/unvisited
 * zoom with slider
 * frustum culling
-* display label of edges
 * reduce number of arguments of GraphEntry and GraphEdge constructor
-* select entries on image
 * drag'n'drop entries on image, in including edges
 * render shadow behind entries
 ....
@@ -110,7 +80,7 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
       position = maxWidth / (number of entries + 1)
       left = (position * index) - (WIDTH / 2)
 ....
-* add entry by pressing hovering (+) button on EntryPanel
+
 
 = PlayerFragment
 
@@ -133,7 +103,7 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 
 == SolutionPanel
 * display list of way points at BookPanel (RecyclerView)
-* information to display: title, id, note (expandable?)
+** information to display: title, id, note (expandable?)
 * delete way point with swipe action
 * calculate solution in separate thread and display wait animation in the meanwhile
 * render an image of the calculated solution and display it
@@ -151,10 +121,10 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 ** RollDie: may be same way like Titan Companion (sandwich menu) and dialog to display result
 
 = Sales
-* In app payment each time a new book is created (CreateCommand)
+* create professional icon
 * create store entry (add images, add description)
 * create manual
-* MVP
+== MVP
 ** replace GenericCommandPanel with GUI (Create, Unvisited, Path, Run, Search, Roll die, Way points, Solve, Set way mark)
 ** display of graph (must-have)
 ** in-app payment (must-have)
