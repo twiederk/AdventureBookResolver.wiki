@@ -2,14 +2,15 @@
 Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 :toc: right
 
+= Projectmanagement
 * clean up backlog
 ** use headings
 ** use asciidoc
 ** add table of content
-* add Firebase analytics
-* add advertisement
 
 = Architecture
+* add Firebase analytics
+* add advertisement
 * remove gradlew from Git?
 * load and save games only to internal files
 ** move load to option menu and open LoadDialog which displays list of games to load in RecyclerView
@@ -41,8 +42,8 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 == Billing
 * add in-app payment to remove advertisement
   You should call queryPurchases() at least twice in your code:
-  * Call queryPurchases() every time your app launches so that you can restore any purchases that a user has made since the app last stopped.
-  * Call queryPurchases() in your onResume() method, because a user can make a purchase when your app is in the background (for example, redeeming a promo code in the Google Play Store app).
+** Call queryPurchases() every time your app launches so that you can restore any purchases that a user has made since the app last stopped.
+** Call queryPurchases() in your onResume() method, because a user can make a purchase when your app is in the background (for example, redeeming a promo code in the Google Play Store app).
 * add app to Google Play Store
 * add in-app payment to buy an empty adventure book
 ** add BillingTest
@@ -65,57 +66,60 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 
 
 = Main Activity
-  * remove clear history from main menu
-  * create instrumented test for restart from option menu
-  * extract option menu handling to separate class
-  * remove MainActivity onCreateOptionsMenu and onOptionsItemSelected
-  * implement test for MainActivity.onStart()
-  * why are get methods of GenericCommandFragment only party covered?
+* remove clear history from main menu
+* create instrumented test for restart from option menu
+* extract option menu handling to separate class
+* remove MainActivity onCreateOptionsMenu and onOptionsItemSelected
+* implement test for MainActivity.onStart()
+* why are get methods of GenericCommandFragment only party covered?
 
 = EntryFragment
-  * Replace EntryPanel with GraphPanel
-  * instrumented tests of Entry- and ActionPanel should verify call of graphPanel.update()
+* Replace EntryPanel with GraphPanel
+* instrumented tests of Entry- and ActionPanel should verify call of graphPanel.update()
+
 == EntryPanel
-    * create enum to hold lambdas of EntryOnFocusChangeListener (like Command)
-    * note get lost, because event to save note isn't fired
+* create enum to hold lambdas of EntryOnFocusChangeListener (like Command)
+* note get lost, because event to save note isn't fired
+
 == ActionPanel
-    * app crashes if adding an action pointing to the same id like the current entry
-    * display message if action isn't added, because of missing label or id
-    * display icon when swiping to delete an action
-    * add button or checkbox to mark entry as way point to EntryPanel
+* app crashes if adding an action pointing to the same id like the current entry
+* display message if action isn't added, because of missing label or id
+* display icon when swiping to delete an action
+* add button or checkbox to mark entry as way point to EntryPanel
+
 == GraphPanel
-    * Game.touch() is the same as Game.move()!?
-    * move input handling of GraphView in separate class
-      => update class diagram in asciidoc
-    * click on current => open EntryPanel (title, note)
-    * remove EntryPanel from EntryFragment
-    * click on other entry => center on entry
-    * render entries not in touch this current node in grey
-      => render half transparent rectangle above entry
-    * move to new entry can open entry panel immediately
-      => title of action could be title of new entry
-    * render title of action to line in Graph
-    * display title and label only for current entry and next entries
-    * display edge.label for next actions
-    * sort entries with same depth by being part of path and then by visited/unvisited
-    * zoom with slider
-    * frustum culling
-    * display label of edges
-    * reduce number of arguments of GraphEntry and GraphEdge constructor
-    * select entries on image
-    * drag'n'drop entries on image, in including edges
-    * render shadow behind entries
+* Game.touch() is the same as Game.move()!?
+* move input handling of GraphView in separate class
+  => update class diagram in asciidoc
+* click on current => open EntryPanel (title, note)
+* remove EntryPanel from EntryFragment
+* click on other entry => center on entry
+* render entries not in touch this current node in grey
+  => render half transparent rectangle above entry
+* move to new entry can open entry panel immediately
+  => title of action could be title of new entry
+* render title of action to line in Graph
+* display title and label only for current entry and next entries
+* display edge.label for next actions
+* sort entries with same depth by being part of path and then by visited/unvisited
+* zoom with slider
+* frustum culling
+* display label of edges
+* reduce number of arguments of GraphEntry and GraphEdge constructor
+* select entries on image
+* drag'n'drop entries on image, in including edges
+* render shadow behind entries
         private val shadowPaint = Paint(0).apply {
           color = 0x101010
           maskFilter = BlurMaskFilter(8f, BlurMaskFilter.Blur.NORMAL)
         }
         // Draw the shadow
         drawOval(shadowBounds, shadowPaint)
-    * center entries of each depth level
+* center entries of each depth level
       - maxWidth: max number of entries * (WIDTH + PADDING)
       - position = maxWidth / (number of entries + 1)
       - left = (position * index) - (WIDTH / 2)
-    * add entry by pressing hovering (+) button on EntryPanel
+* add entry by pressing hovering (+) button on EntryPanel
 
 = PlayerFragment
 == AttributesPanel
