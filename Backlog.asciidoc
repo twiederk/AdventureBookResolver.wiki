@@ -10,33 +10,34 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * add advertisement
 
 = Architecture
-  * remove gradlew from Git?
-  * load and save games only to internal files
-    * move load to option menu and open LoadDialog which displays list of games to load in RecyclerView
-    * rename load/save to export/import and keep them in Generic command panel
-  * save game by quitting the app and load game by starting/resuming the app
-  * add export and import functionality
-    * request permissions only where it is needed
-  * check rights to access filesystem only by loading or saving a file
-  * replace Action with LabeledEdge (access protected source and dest)
-  * update html layouts
-    * PlayerPanel: add content of InventoryFragment, remove BookPanel
-    * SolutionPanel: add BookPanel
-  * allow roll die everywhere in the app
-  * use ArchUnit to check package dependencies
-  * use tabs as headings for fragments (tabbed activity)
-  * use same naming convention for all tests
-  * improve test coverage of Logger, LogFragment, LogActivity
-  * create professional icon
-  * Monkey, MonkeyRunner
-  * check layout of Titan Companion app
-  * use JUnit5 (“Android Unit Testing with JUnit5” von Boon Keat Teo https://link.medium.com/Aovoy5sDp1)
-  * how to test onCreateViewHolder for RecyclerView.Adapter?
-  * ResetCommand: resets to specific entry. Like "go back to chapter start" in Minecraft book
-    * increase number of tries
-    * resets current entry to specific entry
-    * deletes all actions until specific entry (like an undo)
-  * getExternalStoragePublicDirectory(String!): File! is deprecated
+* remove gradlew from Git?
+* load and save games only to internal files
+** move load to option menu and open LoadDialog which displays list of games to load in RecyclerView
+**  rename load/save to export/import and keep them in Generic command panel
+* save game by quitting the app and load game by starting/resuming the app
+* add export and import functionality
+**  request permissions only where it is needed
+* check rights to access filesystem only by loading or saving a file
+* replace Action with LabeledEdge (access protected source and dest)
+* update html layouts
+** PlayerPanel: add content of InventoryFragment, remove BookPanel
+** SolutionPanel: add BookPanel
+* allow roll die everywhere in the app
+* use ArchUnit to check package dependencies
+* use tabs as headings for fragments (tabbed activity)
+* use same naming convention for all tests
+* improve test coverage of Logger, LogFragment, LogActivity
+* create professional icon
+* Monkey, MonkeyRunner
+* check layout of Titan Companion app
+* use JUnit5 (“Android Unit Testing with JUnit5” von Boon Keat Teo https://link.medium.com/Aovoy5sDp1)
+* how to test onCreateViewHolder for RecyclerView.Adapter?
+* ResetCommand: resets to specific entry. Like "go back to chapter start" in Minecraft book
+** increase number of tries
+** resets current entry to specific entry
+** deletes all actions until specific entry (like an undo)
+* getExternalStoragePublicDirectory(String!): File! is deprecated
+
 == Billing
 * add in-app payment to remove advertisement
   You should call queryPurchases() at least twice in your code:
