@@ -1,3 +1,9 @@
+# Version 4.2.0
+* move to entry by touching entry in GraphView
+* bug: graph isn't centered on first open of app
+* get ABR running on laptop
+
+
 # Version 4.1.0
 * update Android Gradle Plugin
 * update Kotlin
