@@ -1,3 +1,7 @@
+= Backlog
+Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
+:toc: right
+
 * clean up backlog
   * use headings
   * use asciidoc
@@ -28,7 +32,7 @@
   * remove comments from Billing (SRP)
   * document different scenarios to implement in app payment
 
-* Architecture
+= Architecture
   * remove gradlew from Git?
   * load and save games only to internal files
     * move load to option menu and open LoadDialog which displays list of games to load in RecyclerView
@@ -57,7 +61,7 @@
     * deletes all actions until specific entry (like an undo)
   * getExternalStoragePublicDirectory(String!): File! is deprecated
 
-* Main Activity
+= Main Activity
   * remove clear history from main menu
   * create instrumented test for restart from option menu
   * extract option menu handling to separate class
@@ -65,18 +69,18 @@
   * implement test for MainActivity.onStart()
   * why are get methods of GenericCommandFragment only party covered?
 
-* EntryFragment
+= EntryFragment
   * Replace EntryPanel with GraphPanel
   * instrumented tests of Entry- and ActionPanel should verify call of graphPanel.update()
-  * EntryPanel
+== EntryPanel
     * create enum to hold lambdas of EntryOnFocusChangeListener (like Command)
     * note get lost, because event to save note isn't fired
-  * ActionPanel
+== ActionPanel
     * app crashes if adding an action pointing to the same id like the current entry
     * display message if action isn't added, because of missing label or id
     * display icon when swiping to delete an action
     * add button or checkbox to mark entry as way point to EntryPanel
-  * GraphPanel
+== GraphPanel
     * Game.touch() is the same as Game.move()!?
     * move input handling of GraphView in separate class
       => update class diagram in asciidoc
@@ -110,27 +114,27 @@
       - left = (position * index) - (WIDTH / 2)
     * add entry by pressing hovering (+) button on EntryPanel
 
-* PlayerFragment
-  * AttributesPanel
-  * GoldPanel
-  * ProvisionsPanel
+= PlayerFragment
+== AttributesPanel
+== GoldPanel
+== ProvisionsPanel
     * display message if provision is eaten
       - fun View.showSnackbar(message : String) { Snackbar.make(this,message,Snackbar.LENGTH_SHORT).show() }
       - fun Context.showToast(msg: String,length : Int) { Toast.makeText(this, msg, Toast.LENGTH_SHORT).show() }
-  * InventoryPanel
+== InventoryPanel
 
-* SolutionFragment
-  * BookPanel
+= SolutionFragment
+== BookPanel
     * display adventure path with RecyclerView.
     * expand path entry if touched, and display note and actions then
-  * SolutionPanel
+== SolutionPanel
     * display list of way points at BookPanel (RecyclerView)
     * information to display: title, id, note (expandable?)
     * delete way point with swipe action
     * calculate solution in separate thread and display wait animation in the meanwhile
     * render an image of the calculated solution and display it
 
-* GenericCommandFragment
+= GenericCommandFragment
   * add instrumented test for each command
   * add instrumented test for clear button
   * check exception handling in ExecuteOnClickListener.executeCommand
@@ -142,7 +146,7 @@
     * Search
     * RollDie: may be same way like Titan Companion (sandwich menu) and dialog to display result
 
-* Sales
+= Sales
   * upload beta version to app store
   * how to release an app (signing an app)
   * In app payment each time a new book is created (CreateCommand)
