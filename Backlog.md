@@ -1,3 +1,7 @@
+* clean up backlog
+  * use headings
+  * use asciidoc
+  * add table of content
 * add Firebase analytics
 * add advertisement
 * add in-app payment to remove advertisement
@@ -25,6 +29,7 @@
   * document different scenarios to implement in app payment
 
 * Architecture
+  * remove gradlew from Git?
   * load and save games only to internal files
     * move load to option menu and open LoadDialog which displays list of games to load in RecyclerView
     * rename load/save to export/import and keep them in Generic command panel
@@ -72,6 +77,17 @@
     * display icon when swiping to delete an action
     * add button or checkbox to mark entry as way point to EntryPanel
   * GraphPanel
+    * Game.touch() is the same as Game.move()!?
+    * move input handling of GraphView in separate class
+      => update class diagram in asciidoc
+    * click on current => open EntryPanel (title, note)
+    * remove EntryPanel from EntryFragment
+    * click on other entry => center on entry
+    * render entries not in touch this current node in grey
+      => render half transparent rectangle above entry
+    * move to new entry can open entry panel immediately
+      => title of action could be title of new entry
+    * render title of action to line in Graph
     * display title and label only for current entry and next entries
     * display edge.label for next actions
     * sort entries with same depth by being part of path and then by visited/unvisited
