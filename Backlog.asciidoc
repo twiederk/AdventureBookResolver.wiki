@@ -3,34 +3,11 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 :toc: right
 
 * clean up backlog
-  * use headings
-  * use asciidoc
-  * add table of content
+** use headings
+** use asciidoc
+** add table of content
 * add Firebase analytics
 * add advertisement
-* add in-app payment to remove advertisement
-  You should call queryPurchases() at least twice in your code:
-  * Call queryPurchases() every time your app launches so that you can restore any purchases that a user has made since the app last stopped.
-  * Call queryPurchases() in your onResume() method, because a user can make a purchase when your app is in the background (for example, redeeming a promo code in the Google Play Store app).
-* add app to Google Play Store
-* add in-app payment to buy an empty adventure book
-  * add BillingTest
-  * write all tests for startBillingFlow
-    * billing client not ready
-    * skuDetailsList is null
-    * skuDetailsList.get(0) is null (zero is a magic number)
-  * write all tests for PurchasesUpdatedListener
-    * handlePurchase
-    * cancel message
-    * error message
-  * How to write tests for billing
-    * Problem async (Coroutines)
-      => Learn about coroutines and how to test them
-    * kotlinx-coroutines-test
-    * Espresso test for billing?
-  * remove log statements from Billing
-  * remove comments from Billing (SRP)
-  * document different scenarios to implement in app payment
 
 = Architecture
   * remove gradlew from Git?
@@ -60,6 +37,31 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
     * resets current entry to specific entry
     * deletes all actions until specific entry (like an undo)
   * getExternalStoragePublicDirectory(String!): File! is deprecated
+== Billing
+* add in-app payment to remove advertisement
+  You should call queryPurchases() at least twice in your code:
+  * Call queryPurchases() every time your app launches so that you can restore any purchases that a user has made since the app last stopped.
+  * Call queryPurchases() in your onResume() method, because a user can make a purchase when your app is in the background (for example, redeeming a promo code in the Google Play Store app).
+* add app to Google Play Store
+* add in-app payment to buy an empty adventure book
+** add BillingTest
+** write all tests for startBillingFlow
+*** billing client not ready
+*** skuDetailsList is null
+*** skuDetailsList.get(0) is null (zero is a magic number)
+** write all tests for PurchasesUpdatedListener
+*** handlePurchase
+*** cancel message
+*** error message
+** How to write tests for billing
+*** Problem async (Coroutines)
+      => Learn about coroutines and how to test them
+** kotlinx-coroutines-test
+** Espresso test for billing?
+* remove log statements from Billing
+* remove comments from Billing (SRP)
+* document different scenarios to implement in app payment
+
 
 = Main Activity
   * remove clear history from main menu
