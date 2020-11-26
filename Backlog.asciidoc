@@ -3,6 +3,7 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 :toc:
 
 = Architecture
+* use Firebase Test Lab to test with "monkeys"
 * replace Action with LabeledEdge (access protected source and dest)
 * update html layouts
 ** PlayerPanel: add content of InventoryFragment, remove BookPanel
