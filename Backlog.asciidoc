@@ -6,9 +6,6 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * The 'kotlin-android-extensions' Gradle plugin is deprecated. Please use this migration guide (https://goo.gle/kotlin-android-extensions-deprecation) to start working with View Binding (https://developer.android.com/topic/libraries/view-binding) and the 'kotlin-parcelize' plugin.
 * use Firebase Test Lab to test with "monkeys"
 * replace Action with LabeledEdge (access protected source and dest)
-* update html layouts
-** PlayerPanel: add content of InventoryFragment, remove BookPanel
-** SolutionPanel: add BookPanel
 * allow roll die everywhere in the app
 * use ArchUnit to check package dependencies
 * use tabs as headings for fragments (tabbed activity)
