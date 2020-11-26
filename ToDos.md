@@ -1,6 +1,4 @@
 # Requirements
-+ Game.touch() is the same as Game.move()!?
-+ move input handling of GraphView in separate class
 - click on current entry opens EntryDialog
 - remove EntryPanel from EntryFragment
 - update html layout of entry fragment
