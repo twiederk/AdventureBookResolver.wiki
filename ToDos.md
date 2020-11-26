@@ -1,8 +1,6 @@
-## Requirements
-+ Game.touch() is the same as Game.move()!?
-* update html layouts
- * PlayerPanel: add content of InventoryFragment, remove BookPanel
- * SolutionPanel: add BookPanel
+# Requirements
+
+* Game.touch() is the same as Game.move()!?
 * click on current => open EntryPanel (title, note)
 * move input handling of GraphView in separate class => update class diagram in asciidoc
 * remove EntryPanel from EntryFragment
@@ -11,10 +9,11 @@
 
 
 
-## ToDos
+# ToDos
+* update html layouts
 
 
 
-## Ideas
+# Ideas
 
 
