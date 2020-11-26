@@ -7,6 +7,9 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * use Firebase Test Lab to test with "monkeys"
 * replace Action with LabeledEdge (access protected source and dest)
 * allow roll die everywhere in the app
+* update html layouts
+** PlayerPanel: add content of InventoryFragment, remove BookPanel
+** SolutionPanel: add BookPanel
 * use ArchUnit to check package dependencies
 * use tabs as headings for fragments (tabbed activity)
 * use same naming convention for all tests
