@@ -8,7 +8,6 @@
 
 
 # ToDos
-- add GraphViewTouchEventHandler to class diagram in asciidoc
 - create EntryDialog  (title, note)
 
 
