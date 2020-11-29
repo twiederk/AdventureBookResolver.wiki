@@ -9,6 +9,10 @@
 
 # ToDos
 - create EntryDialog  (title, note)
+- implemente espresso test to click on current entry in GraphView
+  - click on center of GraphView or center of screen
+  - https://stackoverflow.com/questions/22177590/click-by-bounds-coordinates/22798043
+  - https://stackoverflow.com/questions/33382344/espresso-test-click-x-y-coordinates
 
 
 # Ideas
