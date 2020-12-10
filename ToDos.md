@@ -14,6 +14,8 @@
   - https://stackoverflow.com/questions/33382344/espresso-test-click-x-y-coordinates
 - move action from EntryFragment to EntryDialog
 - rename EntryFragment to GraphFragment
+- fix ignored test (1 unit test, 2 instrumented tests)
+
 
 # Ideas
 
