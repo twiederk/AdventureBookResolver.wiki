@@ -15,6 +15,8 @@
 - move action from EntryFragment to EntryDialog
 - rename EntryFragment to GraphFragment
 - fix ignored test (1 unit test, 2 instrumented tests)
+- move FAB to EntryFragment => remove ActionPanel
+- close dialog by clicking on move action
 
 
 # Ideas
