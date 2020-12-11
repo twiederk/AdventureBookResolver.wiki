@@ -1,7 +1,7 @@
 # Requirements
 + Bug: note get lost, because event to save note isn't fired
 + click on current entry opens EntryDialog
-- remove EntryPanel from EntryFragment
++ remove EntryPanel from EntryFragment
 - update html layout of entry fragment
 - remove gradlew from Git? (compare with laptop)
 - Know How
@@ -12,7 +12,6 @@
 
 
 # ToDos
-- close dialog by clicking on move action
 
 
 # Ideas
