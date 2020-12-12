@@ -13,8 +13,8 @@
   * Proofreading 4 typos
 * squashed to one commit
 * merged into master branch!!!
-* (AFTER MERGE: deleted feature branch)
 * released version from master branch (remove -SNAPSHOT in build.gradle(app))
+* deleted feature branch
 * pushed to GitHub
 * turned requirements into features of version
 * send Know*How links to OnlineKnowHowList project
