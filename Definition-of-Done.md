@@ -1,9 +1,9 @@
 ## Definition of Done
 * all code changes committed
 * all unit and instrumentation tests are green
-* number of tests: 26 / 137
+* number of tests: 26 / 135
 * JUnit test coverage com.d20charactersheet.adventurebookresolver.nativeapp
-  * Class: 87% | Method: 83% | Line: 80%
+  * Class: 89% | Method: 83% | Line: 79%
 * code analyse 
   * Android 3 warnings
     * GraphView.kt: Custom view 'GraphView' overrides 'onTouchEvent' but not 'performClick'
