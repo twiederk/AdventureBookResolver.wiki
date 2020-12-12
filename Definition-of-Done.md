@@ -17,5 +17,6 @@
 * deleted feature branch
 * pushed to GitHub
 * turned requirements into features of version
-* send Know*How links to OnlineKnowHowList project
+* send ideas to backlog
+* send Know-How links to OnlineKnowHowList project
 
