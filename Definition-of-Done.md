@@ -1,7 +1,7 @@
 ## Definition of Done
 * all code changes committed
 * all unit and instrumentation tests are green
-* number of tests: 26 / 135
+* number of tests: 24 / 135
 * JUnit test coverage com.d20charactersheet.adventurebookresolver.nativeapp
   * Class: 89% | Method: 83% | Line: 79%
 * code analyse 
