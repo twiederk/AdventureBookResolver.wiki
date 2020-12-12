@@ -3,6 +3,7 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 :toc:
 
 = Architecture
+* update html layout of graph fragment
 * The 'kotlin-android-extensions' Gradle plugin is deprecated. Please use this migration guide (https://goo.gle/kotlin-android-extensions-deprecation) to start working with View Binding (https://developer.android.com/topic/libraries/view-binding) and the 'kotlin-parcelize' plugin.
 * use Firebase Test Lab to test with "monkeys"
 * replace Action with LabeledEdge (access protected source and dest)
@@ -38,15 +39,11 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * implement test for MainActivity.onStart()
 * why are get methods of GenericCommandFragment only party covered?
 
-= EntryFragment
-* instrumented tests of Entry- and ActionPanel should verify call of graphPanel.update()
-
-== EntryPanel
-* create enum to hold lambdas of EntryOnFocusChangeListener (like Command)
-
-== ActionPanel
+== AddActionDialog
 * Bug: app crashes if adding an action pointing to the same id like the current entry
 * display message if action isn't added, because of missing label or id
+
+== EntryDialog
 * display icon when swiping to delete an action
 * add button or checkbox to mark entry as way point to EntryPanel
 
