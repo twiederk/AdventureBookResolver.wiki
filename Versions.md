@@ -3,6 +3,7 @@
 * remove EntryPanel from EntryFragment
 * Bug: note get lost, because event to save note isn't fired
 
+
 # Version 4.2.0
 * move to entry by touching entry in GraphView
 * bug: graph isn't centered on first open of app
