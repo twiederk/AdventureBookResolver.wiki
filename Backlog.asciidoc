@@ -39,6 +39,8 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * implement test for MainActivity.onStart()
 * why are get methods of GenericCommandFragment only party covered?
 
+= GraphFragment
+
 == AddActionDialog
 * Bug: app crashes if adding an action pointing to the same id like the current entry
 * display message if action isn't added, because of missing label or id
