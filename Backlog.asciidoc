@@ -51,6 +51,7 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * add button or checkbox to mark entry as way point to EntryPanel
 
 == GraphPanel
+* bug: center() calculates with different height, because of the soft keyboard
 * click on other entry => center on entry
 * render entries not in touch this current node in grey => render half transparent rectangle above entry
 * move to new entry can open entry panel immediately => title of action could be title of new entry
