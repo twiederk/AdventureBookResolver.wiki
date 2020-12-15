@@ -47,7 +47,6 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * display message if action isn't added, because of missing label or id
 
 == EntryDialog
-* Bug: update Graph by closing Dialog with ok
 * display icon when swiping to delete an action
 * add button or checkbox to mark entry as way point to EntryPanel
 
