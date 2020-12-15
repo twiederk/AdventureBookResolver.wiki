@@ -38,6 +38,7 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * remove MainActivity onCreateOptionsMenu and onOptionsItemSelected
 * implement test for MainActivity.onStart()
 * why are get methods of GenericCommandFragment only party covered?
+* creating a book from the main menu must allow to name the book
 
 = GraphFragment
 
@@ -46,6 +47,7 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * display message if action isn't added, because of missing label or id
 
 == EntryDialog
+* Bug: update Graph by closing Dialog with ok
 * display icon when swiping to delete an action
 * add button or checkbox to mark entry as way point to EntryPanel
 
@@ -114,6 +116,11 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 ** Run
 ** Search
 ** RollDie: may be same way like Titan Companion (sandwich menu) and dialog to display result
+
+
+== Tables
+* GraphPanel: is rendering of graph to large?
+* AttributesPanel: text provision is broken in two lines
 
 = Sales
 * create professional icon
