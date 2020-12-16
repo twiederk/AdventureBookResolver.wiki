@@ -3,6 +3,7 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 :toc:
 
 = Architecture
+* use -ktx libs (check gradle.build files)
 * update html layout of graph fragment
 * The 'kotlin-android-extensions' Gradle plugin is deprecated. Please use this migration guide (https://goo.gle/kotlin-android-extensions-deprecation) to start working with View Binding (https://developer.android.com/topic/libraries/view-binding) and the 'kotlin-parcelize' plugin.
 * use Firebase Test Lab to test with "monkeys"
