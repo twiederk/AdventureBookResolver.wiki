@@ -43,7 +43,6 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 = GraphFragment
 
 == AddActionDialog
-* Bug: app crashes if adding an action pointing to the same id like the current entry
 * display message if action isn't added, because of missing label or id
 
 == EntryDialog
@@ -51,7 +50,6 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * add button or checkbox to mark entry as way point to EntryPanel
 
 == GraphPanel
-* bug: current entry isn't readable, because it is overdrawn by next entry
 * bug: center() calculates with different height, because of the soft keyboard
 * click on other entry => center on entry
 * render entries not in touch this current node in grey => render half transparent rectangle above entry
