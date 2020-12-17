@@ -10,3 +10,4 @@
 
 
 # Ideas
+- Graphzeichnen: https://de.wikipedia.org/wiki/Graphzeichnen
