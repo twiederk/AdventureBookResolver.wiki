@@ -51,6 +51,8 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * add button or checkbox to mark entry as way point to EntryPanel
 
 == GraphPanel
+* display whole map on one screen and allow to zoom in
+* zoom with slider
 * bug: center() calculates with different height, because of the soft keyboard
 * click on other entry => center on entry
 * render entries not in touch this current node in grey => render half transparent rectangle above entry
@@ -58,7 +60,6 @@ Torsten Wiederkehr <torsten.wiederkehr@gmail.com>
 * display title and label only for current entry and next entries
 * display edge.label for next actions to line in Graph
 * sort entries with same depth by being part of path and then by visited/unvisited
-* zoom with slider
 * frustum culling
 * reduce number of arguments of GraphEntry and GraphEdge constructor
 * drag'n'drop entries on image, in including edges
