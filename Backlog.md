@@ -15,7 +15,7 @@
 * Use same dependencies and Kotlin version in all modules
 * CreateCommandTest should not use BookPromptProvider
 * @ExtendWith(MockitoExtension.class)
-* disable spring*shell.log  
+* disable spring-shell.log  
 * BookStore to administer books
 * use CustomAssertions with AdventureBookResolver
 * Execute combat
