@@ -18,7 +18,45 @@
 * disable spring*shell.log  
 * BookStore to administer books
 * use CustomAssertions with AdventureBookResolver
-* Shell-UI
+* Execute combat
+  * combat mode with specific commands. Display combat mode at prompt
+  * AddEnemyCommand, to add an enemy to combat
+  * FightCommand, to fight one round of combat against one enemy or all enemies
+  * FleeCommand, to flee from combat
+  * LuckCommand, to increase or reduce damage
+* Output text of whole journey
+  * Entry + Action  
+* Clean Code: RenderGraphCommandTest better use of ArgumentCaptor
+* save game in json format
+  * https://www.baeldung.com/kotlin*json*convert*data*class
+  * Gson Android Kotlin Tutorial * Parse Generic Lists from JSON & Introduction (https://youtu.be/8zPkbV4INGA)
+* fix warning in maven build: Source root doesn't exist: E:\projects\AdventureBookResolver\abr-shell-ui\target\generated-test-sources\test-annotations
+
+
+
+# Commands
+* reset: resets to specific entry. Like "go back to chapter start" in Minecraft book
+** increase number of tries
+** resets current entry to specific entry
+** deletes all actions until specific entry (like an undo)
+* jump: jump to existing vertex
+* restart <number>
+  * with number = restart with run to number
+* undo: redo the last move command
+* check luck: 2D6 vs. luck value => success or failure, -1 luck
+
+
+
+# Known bugs
+* Bug: Adventure Path displays entry 1 as untitled
+* Bug: create command without book name should show proper error message
+* Bug: search doesn't find all occurrence of Kräuterladen, Stadtwache and parts of them in book "Die Stadt der Diebe"
+* Bug: search for "Spiegel" doesn't find any result in book "Das Labyrinth des Todes"
+* Bug: Title of BookEntry can't contain a comma (,)
+
+
+
+# Shell-UI
   * display gold
   * increase/decrease gld
   * display provisions
@@ -27,33 +65,3 @@
   * set way mark
   * display way points
   * solve
-* WebGUI
-  * https://learngitbranching.js.org
-  * Raphael JavaScript Library (http://dmitrybaranovskiy.github.io/raphael/)
-* Execute combat
-  * combat mode with specific commands. Display combat mode at prompt
-  * AddEnemyCommand, to add an enemy to combat
-  * FightCommand, to fight one round of combat against one enemy or all enemies
-  * FleeCommand, to flee from combat
-  * LuckCommand, to increase or reduce damage
-* Commands
-  * jump: jump to existing vertex
-  * restart <number>
-    * with number = restart with run to number
-  * undo: redo the last move command
-  * check luck: 2D6 vs. luck value => success or failure, -1 luck
-* Output text of whole journey
-  * Entry + Action  
-* Adventure Book Game
-* Clean Code: RenderGraphCommandTest better use of ArgumentCaptor
-* Adventure books
-  * The warlock of the firetop mountain solve
-* save game in json format
-  * https://www.baeldung.com/kotlin*json*convert*data*class
-  * Gson Android Kotlin Tutorial * Parse Generic Lists from JSON & Introduction (https://youtu.be/8zPkbV4INGA)
-* fix warning in maven build: Source root doesn't exist: E:\projects\AdventureBookResolver\abr-shell-ui\target\generated-test-sources\test-annotations
-* Bug: Adventure Path displays entry 1 as untitled
-* Bug: create command without book name should show proper error message
-* Bug: search doesn't find all occurrence of Kräuterladen, Stadtwache and parts of them in book "Die Stadt der Diebe"
-* Bug: search for "Spiegel" doesn't find any result in book "Das Labyrinth des Todes"
-* Bug: Title of BookEntry can't contain a comma (,)
