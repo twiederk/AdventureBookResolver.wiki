@@ -1,4 +1,4 @@
-* replace swipe between screens with buttom navigation
+# Architecture
 * store date at start of book
 * count duration of playing a book
 * count number of monster kills
@@ -53,5 +53,6 @@
 * fix warning in maven build: Source root doesn't exist: E:\projects\AdventureBookResolver\abr-shell-ui\target\generated-test-sources\test-annotations
 * Bug: Adventure Path displays entry 1 as untitled
 * Bug: create command without book name should show proper error message
-* Bug: search doesn't find all occurrence of Kräuterladen, Stadtwache and parts of them
+* Bug: search doesn't find all occurrence of Kräuterladen, Stadtwache and parts of them in book "Die Stadt der Diebe"
+* Bug: search for "Spiegel" doesn't find any result in book "Das Labyrinth des Todes"
 * Bug: Title of BookEntry can't contain a comma (,)
