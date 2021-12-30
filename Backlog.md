@@ -1,4 +1,5 @@
 # Architecture
+* use ArchUnit to check package dependencies (framework)
 * store date at start of book
 * count duration of playing a book
 * count number of monster kills
