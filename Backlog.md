@@ -17,7 +17,7 @@
 * disable spring*shell.log  
 * BookStore to administer books
 * use CustomAssertions with AdventureBookResolver
-* Shell*UI
+* Shell-UI
   * display gold
   * increase/decrease gld
   * display provisions
@@ -40,7 +40,7 @@
   * restart <number>
     * with number = restart with run to number
   * undo: redo the last move command
-  * check luck: 2D6 vs. luck value => success or failure, *1 luck
+  * check luck: 2D6 vs. luck value => success or failure, -1 luck
 * Output text of whole journey
   * Entry + Action  
 * Adventure Book Game
@@ -50,7 +50,7 @@
 * save game in json format
   * https://www.baeldung.com/kotlin*json*convert*data*class
   * Gson Android Kotlin Tutorial * Parse Generic Lists from JSON & Introduction (https://youtu.be/8zPkbV4INGA)
-* fix warning in maven build: Source root doesn't exist: E:\projects\AdventureBookResolver\abr*shell*ui\target\generated*test*sources\test*annotations
+* fix warning in maven build: Source root doesn't exist: E:\projects\AdventureBookResolver\abr-shell-ui\target\generated-test-sources\test-annotations
 * Bug: Adventure Path displays entry 1 as untitled
 * Bug: create command without book name should show proper error message
 * Bug: search doesn't find all occurrence of Kräuterladen, Stadtwache and parts of them
