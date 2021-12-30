@@ -161,7 +161,6 @@
 
 
 # Version 1.4.0
-============
 + run: determines path to destination vertex and follow this path, including adventure path
 
 
