@@ -3,7 +3,7 @@
     * Kotlin 3 warnings
     * Properties Files 1 warning
 * all code committed to VCS
-* all tests green (abr*core, abr*shell*ui)
+* all tests green (abr-core, abr-shell-ui)
 * check test coverage
   * Class: ?% | Method: ?% | Line: ?% | Branch: ?%
 * squashed to one commit
