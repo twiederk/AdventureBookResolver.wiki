@@ -1,7 +1,7 @@
-* code analyse
-  * checked code with IntelliJ code inspection
-    * Kotlin 3 warnings
-    * Properties Files 1 warning
+* checked code with IntelliJ code inspection
+  * Kotlin 3 warnings, 1 weak warning
+  * Package Search 14 warnings
+  * Properties Files 1 warning
 * all code committed to VCS
 * all tests green (abr-core, abr-shell-ui)
 * check test coverage
