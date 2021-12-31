@@ -1,4 +1,4 @@
-# Version 2.1.0
+# Version 2.1.0 (31.12.2021)
 * Added title entry to search
 
 
