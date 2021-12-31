@@ -1,17 +1,15 @@
 # Architecture
-* use ArchUnit to check package dependencies (framework)
+* mark entries with combat
 * store date at start of book
 * count duration of playing a book
 * count number of monster kills
 * configure restart: Leather armor, sword, backpack, 10 provisions, gold
-* Set start point of restart command
 * List of never visited entries (to read after adventure)
 * Items can be attached to entry. If you visit the entry you get the item. How to add an item you get only of you pay 1 gold?
 * weight edges to allow good and bad choices of actions and calculate them in shortest path
 * store adventure path of each try and allow to render graph with adventure path of different tries
 * Squash commits of version 0.1.0 in master branch
 * Can graph and performedActions be private (AdventureBook)?
-* Apply Object Calisthenics
 * Use same dependencies and Kotlin version in all modules
 * CreateCommandTest should not use BookPromptProvider
 * @ExtendWith(MockitoExtension.class)
@@ -50,15 +48,13 @@
 # Known bugs
 * Bug: Adventure Path displays entry 1 as untitled
 * Bug: create command without book name should show proper error message
-* Bug: search doesn't find all occurrence of Kräuterladen, Stadtwache and parts of them in book "Die Stadt der Diebe"
-* Bug: search for "Spiegel" doesn't find any result in book "Das Labyrinth des Todes"
 * Bug: Title of BookEntry can't contain a comma (,)
 
 
 
 # Shell-UI
   * display gold
-  * increase/decrease gld
+  * increase/decrease gold
   * display provisions
   * increase/decrease provisions
   * eat provision
