@@ -1,3 +1,7 @@
+# Version 2.1.0
+* Added title entry to search
+
+
 # Version 2.0.0
 * open access to graph
 * move BookRenderer to abr-shell-ui
@@ -5,9 +9,8 @@
 
 
 # Version 1.17.1
-+ Bug: gold and provision aren't reset after restart
-+ remove unnecessary files in misc folder
-
+* Bug: gold and provision aren't reset after restart
+* remove unnecessary files in misc folder
 
 
 # Version 1.17.0
