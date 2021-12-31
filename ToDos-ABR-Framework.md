@@ -5,7 +5,7 @@
 
 
 ## Technical
-* create DoR
+* [DONE] create DoR
 * use ArchUnit to check package dependencies
 
 
