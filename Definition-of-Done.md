@@ -9,7 +9,7 @@
 * squashed to one commit
 * merged into master branch
 * deleted feature branch
-* released version from master branch
+* released version from master branch (remove -SNAPSHOT from pom.xml)
 * pushed to GitHub
 * turned requirements into features of version
 * install new version
