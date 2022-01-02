@@ -1,4 +1,6 @@
 # Architecture
+* publish abr-shell-ui
+  * document release process
 * use ArchUnit to check package dependencies
 * mark entries with combat
 * store date at start of book
