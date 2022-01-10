@@ -1,4 +1,5 @@
 # Architecture
+* search should also check the id of the entry. In that way you can enter the id of the entry and find it with the search
 * use ArchUnit to check package dependencies
 * mark entries with combat
 * store date at start of book
