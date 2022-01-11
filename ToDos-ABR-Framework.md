@@ -7,8 +7,8 @@
 ## Technical
 * [DONE] update DoR
 * update dependencies
-* use ArchUnit to check package dependencies
 * use same dependencies and Kotlin version in all modules
+* use ArchUnit to check package dependencies
 * publish abr-shell-ui
   * fix unit tests
   * document release process
