@@ -5,6 +5,9 @@
 
 
 ## Technical
+* update DoR
+  * which pom must be updated?
+  * should abr-core and abr-shell-ui have different versions
 * update dependencies
 * use ArchUnit to check package dependencies
 * use same dependencies and Kotlin version in all modules
