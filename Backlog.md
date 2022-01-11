@@ -1,6 +1,4 @@
 # Architecture
-* search should also check the id of the entry. In that way you can enter the id of the entry and find it with the search
-* use ArchUnit to check package dependencies
 * mark entries with combat
 * store date at start of book
 * count duration of playing a book
@@ -12,7 +10,6 @@
 * store adventure path of each try and allow to render graph with adventure path of different tries
 * Squash commits of version 0.1.0 in master branch
 * Can graph and performedActions be private (AdventureBook)?
-* Use same dependencies and Kotlin version in all modules
 * CreateCommandTest should not use BookPromptProvider
 * @ExtendWith(MockitoExtension.class)
 * disable spring-shell.log  
