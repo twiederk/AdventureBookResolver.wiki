@@ -5,10 +5,9 @@
 
 
 ## Technical
-* update DoR
-* update dependencies
-* use same dependencies and Kotlin version in all modules
-* use ArchUnit to check package dependencies
+* [DONE] update DoR
+* [DONE] update dependencies
+* [DONE] use ArchUnit to check package dependencies
 * publish abr-shell-ui
   * fix unit tests
   * document release process
@@ -16,10 +15,6 @@
 
 
 # To-Dos
-* check DoR again
-  * do we need version in pom.xml of abr-core?
-* fix abr-core unit tests
-  * check jdk version
 * fix abr-shell-ui unit tess
 
 
