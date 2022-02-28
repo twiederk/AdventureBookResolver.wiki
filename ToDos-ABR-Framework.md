@@ -9,13 +9,12 @@
 * [DONE] update dependencies
 * [DONE] use ArchUnit to check package dependencies
 * publish abr-shell-ui
-  * fix unit tests
+  * [DONE] fix unit tests
   * document release process
 
 
 
 # To-Dos
-* fix abr-shell-ui unit tess
 
 
 
