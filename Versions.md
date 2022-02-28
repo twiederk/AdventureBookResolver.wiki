@@ -1,3 +1,6 @@
+# Version 2.2.0 (28.02.2022)
+* Added entry it to search
+
 # Version 2.1.0 (31.12.2021)
 * Added title entry to search
 
