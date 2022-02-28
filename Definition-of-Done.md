@@ -1,11 +1,10 @@
 * checked code with IntelliJ code inspection
-  * Kotlin 3 warnings, 1 weak warning
-  * Package Search 14 warnings
-  * Properties Files 1 warning
+* number of @Suppress: 2
 * all code committed to VCS
 * all tests green (abr-core, abr-shell-ui)
 * check test coverage
-  * Class: ?% | Method: ?% | Line: ?% | Branch: ?%
+  * abr-core: Class: 100% | Method: 97% | Line: 98% | Branch: 93% (com.d20charactersheet.adventurebookresolver.core)
+  * abr-shell-ui: Class: 96% | Method: 98% | Line: 99% | Branch: 47% (com.d20charactersheet.adventurebookresolver.shellui)
 * squashed to one commit
 * merged into master branch
 * deleted feature branch
