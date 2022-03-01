@@ -1,4 +1,5 @@
 # Architecture
+* set scope test for ArchUnit
 * mark entries with combat
 * store date at start of book
 * count duration of playing a book
