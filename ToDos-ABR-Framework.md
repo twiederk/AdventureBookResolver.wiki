@@ -17,5 +17,6 @@
 
 
 # Ideas
+* set scope test for ArchUnit
 
 
