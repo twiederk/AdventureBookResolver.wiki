@@ -34,10 +34,10 @@
 
 # Commands
 * reset: resets to specific entry. Like "go back to chapter start" in Minecraft book
-** increase number of tries
-** resets current entry to specific entry
-** deletes all actions until specific entry (like an undo)
-* jump: jump to existing vertex
+  * increase number of tries
+  * resets current entry to specific entry
+  * deletes all actions until specific entry (like an undo)
+* jump: jump to existing entry
 * restart <number>
   * with number = restart with run to number
 * undo: redo the last move command
@@ -53,11 +53,11 @@
 
 
 # Shell-UI
-  * display gold
-  * increase/decrease gold
-  * display provisions
-  * increase/decrease provisions
-  * eat provision
-  * set way mark
-  * display way points
-  * solve
+* display gold
+* increase/decrease gold
+* display provisions
+* increase/decrease provisions
+* eat provision
+* set way mark
+* display way points
+* solve
