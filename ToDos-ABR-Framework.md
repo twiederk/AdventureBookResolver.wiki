@@ -6,13 +6,11 @@
 
 
 ## Technical
-* update dependencies
+* [DONE] update dependencies
 
 
 
 # To-Dos
-* DoR
-* update dependencies
 * add solve command to shell-ui
 * display feedback while calculating solution
 
