@@ -1,8 +1,8 @@
 # Requirements
 ## Business
-* add solve command to shell-ui
+* [DONE] add solve command to shell-ui
+* [DONE] calculate solution of Island of the Lizard King
 * display feedback while calculating solution
-* calculate solution of Island of the Lizard King
 
 
 ## Technical
@@ -11,7 +11,6 @@
 
 
 # To-Dos
-* add solve command to shell-ui
 * display feedback while calculating solution
 
 
