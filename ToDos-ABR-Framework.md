@@ -24,5 +24,6 @@
 
 
 # Ideas
+* replace mockitokotlin2 with Mockito-Kotlin
 
 
