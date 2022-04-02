@@ -13,6 +13,7 @@
 # To-Dos
 * display feedback while calculating solution
 * Drop combinations which contains entries which are not reachable
+  * create an extra class to store and handle the list of combinations
 * cache already calculated paths
 
 
