@@ -12,7 +12,6 @@
 
 # To-Dos
 * display feedback while calculating solution
-* Calculate and display duration of calculation
 * Drop combinations which contains entries which are not reachable
 * Create graph to test with
 
