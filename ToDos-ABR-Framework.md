@@ -13,6 +13,7 @@
 # To-Dos
 * display feedback while calculating solution
 * Drop combinations which contains entries which are not reachable
+* cache already calculated paths
 * Create graph to test with
 
 
