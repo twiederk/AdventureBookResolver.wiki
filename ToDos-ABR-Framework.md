@@ -13,8 +13,10 @@
 # To-Dos
 * display feedback while calculating solution
 * Drop combinations which contains entries which are not reachable
-  * create an extra class to store and handle the list of combinations (object calisthenics)
   * Use OPEN/CLOSE
+  * identify which books entries have no connection
+  * remove all combinations which contain this connection
+  * maybe Combinations should implement MutableIterator
 * cache already calculated paths
 
 
