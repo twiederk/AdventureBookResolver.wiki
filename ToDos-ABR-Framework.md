@@ -14,7 +14,6 @@
 * display feedback while calculating solution
 * Drop combinations which contains entries which are not reachable
   * Use OPEN/CLOSE
-  * identify which books entries have no connection
   * remove all combinations which contain this connection
   * maybe Combinations should implement MutableIterator
 * cache already calculated paths
