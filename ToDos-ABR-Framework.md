@@ -12,6 +12,7 @@
 
 # To-Dos
 * DoD
+* Publish
 
 
 # Know-How
