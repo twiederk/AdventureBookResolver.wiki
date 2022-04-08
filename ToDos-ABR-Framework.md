@@ -2,7 +2,7 @@
 ## Business
 * [DONE] add solve command to shell-ui
 * [DONE] calculate solution of Island of the Lizard King
-* display feedback while calculating solution
+* [DONE] display feedback while calculating solution
 
 
 ## Technical
@@ -11,10 +11,7 @@
 
 
 # To-Dos
-* display feedback while calculating solution
-* check output of ConsoleBookSolverListener and decide what to display in the console while calculation is running
-* integrate BookSolverListener in App
-
+* DoD
 
 
 # Know-How
