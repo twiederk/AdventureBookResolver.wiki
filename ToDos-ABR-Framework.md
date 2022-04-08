@@ -11,6 +11,15 @@
 
 
 # To-Dos
+* use custom getter for Combinations.size and Combinations.isEmpty
+```
+val size
+    get() = combinations.size
+
+val isEmpty
+    get() = combinations.isEmpty()
+```
+
 * DoD
 * Publish
 
