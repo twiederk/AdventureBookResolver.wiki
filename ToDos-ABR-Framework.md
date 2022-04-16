@@ -7,14 +7,12 @@
 
 
 ## Technical
-* update dependencies
-* replace mockitokotlin2 with Mockito-Kotlin
+* [DONE] update dependencies
+* [DONE] replace mockitokotlin2 with Mockito-Kotlin
 
 
 
 # To-Dos
-* update dependencies
-* replace mockitokotlin2 with Mockito-Kotlin
 
 
 
