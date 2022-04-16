@@ -1,3 +1,8 @@
+# Version 2.3.0 (16.04.2022)
+* Provide feedback while calculating solution
+* Added solve command to shell-ui
+
+
 # Version 2.2.0 (28.02.2022)
 * Added entry it to search
 
