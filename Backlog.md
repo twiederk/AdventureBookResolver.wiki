@@ -1,5 +1,4 @@
 # Architecture
-* replace mockitokotlin2 with Mockito-Kotlin
 * set scope test for ArchUnit
 * mark entries with combat
 * store date at start of book
@@ -34,9 +33,6 @@
 
 
 # Commands
-* solve:
-  * cache already calculated paths
-  * remove combinations while creating permutations
 * reset: resets to specific entry. Like "go back to chapter start" in Minecraft book
   * increase number of tries
   * resets current entry to specific entry
