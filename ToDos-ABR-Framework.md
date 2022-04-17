@@ -13,7 +13,7 @@
 
 
 # To-Dos
-* Create class to calculate Fakultät
+* Create class to calculate Fakultät 1!=1, 2!=2, 3!=6, 4!=24, 5!=120
 * Create tests for Combinaton of BookEntry 1 to BookEntry 4
 
 
