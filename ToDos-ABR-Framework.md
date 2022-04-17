@@ -13,6 +13,8 @@
 
 
 # To-Dos
+* Create class to calculate Fakultät
+* Create tests for Combinaton of BookEntry 1 to BookEntry 4
 
 
 
