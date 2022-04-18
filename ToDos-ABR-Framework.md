@@ -14,8 +14,9 @@
 
 # To-Dos
 * Create class to calculate Fakultät 1!=1, 2!=2, 3!=6, 4!=24, 5!=120
-* Add output of calculation steps, including level of recursion as indent
-* Create tests for Combinaton of BookEntry 1 to BookEntry 4
+* Understand permutate method
+  * Add output of calculation steps, including level of recursion as indent
+  * Create tests for Combinaton of BookEntry 1 to BookEntry 4
 
 
 
