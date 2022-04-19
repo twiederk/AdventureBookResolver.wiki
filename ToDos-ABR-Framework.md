@@ -13,24 +13,26 @@
 
 
 # To-Dos
+* delete CombinationTest.kt
 * remove combinations while creating permutations
-Idea:
+
+## Idea
 Permutation of way points is done from end to start of possible combination. If we find a invalid connection at the one point of the combination we don't need to calculate any permutation behind this invalid connection, because this can never be a valid solution.
 
-Requirements
+## Requirements
 * Calculate number of possible combinations at the start using FactorialCalculator (maxCombinations)
 * Calculate remaining combinations while searching for solution
 
-## Way Points 1
+### Way Points 1
 maxCombinations: 1
 a: (1)
 
-## Way Points 2
+### Way Points 2
 maxCombinations: 2
 a: (1), (2)
 b: (2), (1)
 
-## Way Points 3
+### Way Points 3
 maxCombinations: 6
 a: (1), (2), (3)
 b: (1), (3), (2)
@@ -39,7 +41,7 @@ d: (2), (3), (1)
 e: (3), (1), (2)
 f: (3), (2), (1)
 
-## Way Points 4
+### Way Points 4
 maxCombinations: 24
 a: (1), (2), (3), (4)
 b: (1), (2), (4), (3)
