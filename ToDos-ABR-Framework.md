@@ -1,8 +1,6 @@
 # Requirements
 ## Business
-* solve:
-  * remove combinations while creating permutations
-  * cache already calculated paths
+* skip combinations while finding solution and creating permutations
 
 
 
@@ -14,8 +12,14 @@
 
 # To-Dos
 * delete CombinationTest.kt
-* Calculate number of possible combinations at the start using FactorialCalculator (maxCombinations)
-* Calculate remaining combinations while searching for solution
+* integrate implemented solution in Combinations project
+  * Combinations => BookSolver
+  * Check BookSolverListener interface to use Long instead of Int
+  * integrate tests
+* integrate new abr-framework version in shell-ui
+  * test echse.abr with new BookSolver
+* integrate new abr-framework version in app
+
 
 
 
