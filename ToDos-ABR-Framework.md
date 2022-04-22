@@ -13,7 +13,6 @@
 # To-Dos
 * integrate implemented solution in Combinations project
   * Use OPEN/CLOSE
-  * integrate ProgressTest
 * remove BruteForceBookSolver, including all required classes like Combinations and tests
 * Reduce solution class to necessary properties
 * should graph be part of constructor or argument of solveBook?
