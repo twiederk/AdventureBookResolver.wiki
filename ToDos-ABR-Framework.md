@@ -13,6 +13,7 @@
 # To-Dos
 * delete CombinationTest.kt
 * integrate implemented solution in Combinations project
+  * Use OPEN/CLOSE
   * Combinations => BookSolver
   * Check BookSolverListener interface to use Long instead of Int
   * integrate tests
