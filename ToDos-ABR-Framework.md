@@ -11,12 +11,13 @@
 
 
 # To-Dos
-* delete CombinationTest.kt
 * integrate implemented solution in Combinations project
   * Use OPEN/CLOSE
-  * Combinations => BookSolver
-  * Check BookSolverListener interface to use Long instead of Int
-  * integrate tests
+  * integrate ProgressTest
+* remove BruteForceBookSolver, including all required classes like Combinations and tests
+* Reduce solution class to necessary properties
+* should graph be part of constructor or argument of solveBook?
+* Does LeftToRightBookSolver support startPoint (BookEntry(1)) properly?
 * integrate new abr-framework version in shell-ui
   * test echse.abr with new BookSolver
 * integrate new abr-framework version in app
