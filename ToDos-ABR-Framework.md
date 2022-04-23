@@ -11,7 +11,6 @@
 
 
 # To-Dos
-* support startPoint (BookEntry(1)) properly
 * remove BruteForceBookSolver, including all required classes like Combinations and tests
 * reduce solution class to necessary properties
 * should graph be part of constructor or argument of solveBook?
