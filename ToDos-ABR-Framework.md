@@ -11,7 +11,6 @@
 
 
 # To-Dos
-* should graph be part of constructor or argument of solveBook?
 * integrate new abr-framework version in shell-ui
   * check output of ConsoleBookSolverListener (Remaining combinations:)
   * test echse.abr with new BookSolver
