@@ -3,11 +3,11 @@
 * all code committed to VCS
 * all tests green (abr-core, abr-shell-ui)
 * number of tests
-  * abr-core: 108
+  * abr-core: 114
   * abr-shell-ui: 45
 * check test coverage
-  * abr-core: Class: 100% | Method: 96% | Line: 98% | Branch: 86% (package: core)
-  * abr-shell-ui: Class: 96% | Method: 98% | Line: 99% | Branch: 40% (package: shellui)
+  * abr-core: Class: 100% | Method: 97% | Line: 99% | Branch: 93% (package: core)
+  * abr-shell-ui: Class: 96% | Method: 98% | Line: 99% | Branch: 44% (package: shellui)
 * squashed to one commit
 * merged into master branch
 * deleted feature branch
