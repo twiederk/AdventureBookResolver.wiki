@@ -1,5 +1,5 @@
 * checked code with IntelliJ code inspection
-* number of @Suppress: 5
+* number of @Suppress: 2
 * all code committed to VCS
 * all tests green (abr-core, abr-shell-ui)
 * number of tests
