@@ -12,6 +12,7 @@
 
 # To-Dos
 * DoR
+* update dependencies
 * Solution should contain all BookEntries not only the way points
   * Fix all tests of ValidationBookSolverSolutionTest
 
