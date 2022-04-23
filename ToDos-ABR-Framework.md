@@ -12,8 +12,8 @@
 
 # To-Dos
 * integrate new abr-framework version in shell-ui
-  * check output of ConsoleBookSolverListener (Remaining combinations:)
-  * test echse.abr with new BookSolver
+  * format out put of combinations: 1.000
+  * Solution should contain all BookEntries not only the way points
 * integrate new abr-framework version in app
 
 
