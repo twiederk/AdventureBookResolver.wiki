@@ -1,3 +1,8 @@
+# Version 2.4.0 (23.04.2022)
+* Added ValidationBookSolver which skips permutation with invalid connections while finding solution
+* Replaced mockitokotlin2 with Mockito-Kotlin
+
+
 # Version 2.3.0 (16.04.2022)
 * Provide feedback while calculating solution
 * Added solve command to shell-ui
