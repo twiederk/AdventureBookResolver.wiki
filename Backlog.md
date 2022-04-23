@@ -1,4 +1,7 @@
 # Architecture
+* Solution should contain all BookEntries not only the way points
+  * Fix all tests of ValidationBookSolverSolutionTest
+* cache calculated connections
 * set scope test for ArchUnit
 * mark entries with combat
 * store date at start of book
