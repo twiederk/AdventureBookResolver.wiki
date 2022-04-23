@@ -1,6 +1,6 @@
 # Requirements
 ## Business
-* skip combinations while finding solution and creating permutations
+* [DONE] skip combinations while finding solution and creating permutations
 
 
 
@@ -11,7 +11,6 @@
 
 
 # To-Dos
-* integrate new abr-framework version in app
 * DoD
 
 
