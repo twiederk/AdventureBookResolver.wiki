@@ -2,6 +2,7 @@
 ## Business
 * Solution should contain all BookEntries not only the way points
   * Fix all tests of ValidationBookSolverSolutionTest
+* BookSolverListener should fire foundSolution
 
 
 
