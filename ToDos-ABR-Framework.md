@@ -24,6 +24,6 @@
 
 
 # Ideas
-* Support start and end as WAYMARK enum
+* Support START_POINT and FINAL_POINT as WAYMARK enum
 * Add shadow to EntryIdView
 
