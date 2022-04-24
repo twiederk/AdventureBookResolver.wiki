@@ -7,12 +7,11 @@
 
 
 ## Technical
-* update dependencies
 
 
 
 # To-Dos
-* update dependencies
+* BookSolverListener should fire foundSolution
 * Solution should contain all BookEntries not only the way points
   * Fix all tests of ValidationBookSolverSolutionTest
 
