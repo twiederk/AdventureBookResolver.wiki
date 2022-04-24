@@ -23,3 +23,6 @@
 
 
 # Ideas
+* Support start and end as WAYMARK enum
+* Add shadow to EntryIdView
+
