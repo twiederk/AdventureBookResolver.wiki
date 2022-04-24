@@ -2,7 +2,7 @@
 ## Business
 * Solution should contain all BookEntries not only the way points
   * Fix all tests of ValidationBookSolverSolutionTest
-* BookSolverListener should fire foundSolution
+* [DONE] BookSolverListener should fire foundSolution
 
 
 
@@ -11,7 +11,6 @@
 
 
 # To-Dos
-* BookSolverListener should fire foundSolution
 * Solution should contain all BookEntries not only the way points
   * Fix all tests of ValidationBookSolverSolutionTest
 
