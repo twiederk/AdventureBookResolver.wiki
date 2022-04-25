@@ -1,4 +1,5 @@
 # Architecture
+* Support START_POINT and FINAL_POINT as WAYMARK enum
 * cache calculated connections
 * set scope test for ArchUnit
 * mark entries with combat
