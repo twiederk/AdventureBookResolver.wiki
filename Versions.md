@@ -1,3 +1,8 @@
+# Version 2.5.0 (25.04.2022)
+* Added all entries to solution not only way points
+* Added event to BookSolver to inform about found solution
+
+
 # Version 2.4.0 (23.04.2022)
 * Added ValidationBookSolver which skips permutation with invalid connections while finding solution
 * Replaced mockitokotlin2 with Mockito-Kotlin
