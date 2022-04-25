@@ -10,7 +10,6 @@
 
 
 # To-Dos
-* Add tests for GraphSolver
 * DoD
 * Release abr-core
 * Release abr-shell-ui
