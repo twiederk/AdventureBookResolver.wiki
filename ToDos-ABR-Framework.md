@@ -1,8 +1,7 @@
 # Requirements
 ## Business
-* Solution should contain all BookEntries not only the way points
-  * Fix all tests of ValidationBookSolverSolutionTest
-* [DONE] BookSolverListener should fire foundSolution
+* [DONE] Add all entries ins solution not only the way points
+* [DONE] Add number of found solution while calculating solutions
 
 
 
@@ -11,8 +10,9 @@
 
 
 # To-Dos
-* Solution should contain all BookEntries not only the way points
-  * Fix all tests of ValidationBookSolverSolutionTest
+* DoD
+* Release abr-core
+* Release abr-shell-ui
 
 
 
