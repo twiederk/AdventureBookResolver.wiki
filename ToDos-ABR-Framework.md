@@ -1,7 +1,5 @@
 # Requirements
 ## Business
-* [DONE] Add all entries ins solution not only the way points
-* [DONE] Add number of found solution while calculating solutions
 
 
 
