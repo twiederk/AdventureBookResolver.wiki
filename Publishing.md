@@ -5,5 +5,5 @@
 * start new version 
   * start Ubunto
   * `cd "/mnt/c/Program Files/AdventureBookResolver"`
-  * `java -jar ./adventure-book-resolver-2.5.0.jar`
+  * `java -jar ./adventure-book-resolver-2.6.0.jar`
 * test new features
