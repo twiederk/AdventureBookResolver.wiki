@@ -1,3 +1,7 @@
+# Version 2.6.0 (18.07.2022)
+* Added get actions of given entry
+
+
 # Version 2.5.0 (25.04.2022)
 * Added all entries to solution not only way points
 * Added event to BookSolver to inform about found solution
